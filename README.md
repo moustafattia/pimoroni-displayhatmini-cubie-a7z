@@ -149,4 +149,4 @@ MIT
 
 ## Credits
 
-Developed as part of the [YoyoPod](https://github.com/moustafattia/yoyo-py) project - an iPod-inspired VoIP and music player for Raspberry Pi and Radxa boards.
+Developed as part of the [YoyoPod](https://github.com/moustafattia/yoyo-py) project.
